@@ -2,9 +2,9 @@ import { defineConfig } from 'vitepress'
 
 export default defineConfig({
   lang: 'zh-CN',
-  title: 'HelloWorld_cc',
-  description: 'HelloWorld_cc 项目文档',
-  base: '/HelloWorld_cc/',
+  title: 'Atlas Wiki',
+  description: 'Atlas Wiki 知识库',
+  base: '/atlas-wiki/',
   outDir: '../docs',
   themeConfig: {
     nav: [
@@ -25,7 +25,7 @@ export default defineConfig({
       },
     ],
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/borncrazy123/HelloWorld_cc' },
+      { icon: 'github', link: 'https://github.com/borncrazy123/atlas-wiki' },
     ],
     outline: { level: [2, 3], label: '本页目录' },
     docFooter: { prev: '上一页', next: '下一页' },

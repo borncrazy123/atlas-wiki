@@ -2,7 +2,7 @@
 layout: home
 
 hero:
-  name: HelloWorld_cc
+  name: Atlas Wiki
   text: 项目文档
   tagline: dsh-superagent 原型测试仓库的文档站点
   actions:
@@ -11,7 +11,7 @@ hero:
       link: /guide/getting-started
     - theme: alt
       text: GitHub 仓库
-      link: https://github.com/borncrazy123/HelloWorld_cc
+      link: https://github.com/borncrazy123/atlas-wiki
 
 features:
   - title: bubble_sort
